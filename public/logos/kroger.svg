@@ -1,0 +1,6 @@
+<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+  <title>Kroger</title>
+  <path fill="#0066CC" d="M12 2L2 7l10 5 10-5-10-5zm0 2.18l8.18 4.09L12 17.64 3.82 13.55 12 9.46z"/>
+  <ellipse fill="white" cx="12" cy="13" rx="5" ry="2"/>
+  <text x="12" y="13.5" font-family="Arial, sans-serif" font-size="5" font-weight="bold" fill="#0066CC" text-anchor="middle">KROGER</text>
+</svg>

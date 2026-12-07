@@ -1,0 +1,19 @@
+{
+  "name": "abhishek-naik-portfolio",
+  "version": "1.0.0",
+  "description": "Professional 3D Animated Portfolio - Senior Automation Lead | SDET | Test Automation Architect",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.165.0",
+    "gsap": "^3.12.5",
+    "lenis": "^1.1.13"
+  },
+  "devDependencies": {
+    "vite": "^5.3.1"
+  }
+}

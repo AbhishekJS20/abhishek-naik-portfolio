@@ -1,0 +1,5 @@
+<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+  <title>CGI</title>
+  <path fill="#E31937" d="M12 2L2 7l10 5 10-5-10-5zm0 2.18l8.18 4.09L12 17.64 3.82 13.55 12 9.46z"/>
+  <text x="12" y="16" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="white" text-anchor="middle">CGI</text>
+</svg>
