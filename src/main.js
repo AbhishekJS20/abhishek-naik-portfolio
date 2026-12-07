@@ -5,6 +5,8 @@ import Lenis from 'lenis';
 
 gsap.registerPlugin(ScrollTrigger);
 
+const basePath = '/abhishek-naik-portfolio';
+
 const experienceData = [
   {
     company: 'Coforge',
@@ -166,6 +168,7 @@ const certificationsData = [
 
 class Portfolio {
   constructor() {
+    this.basePath = '';
     this.heroScene = null;
     this.heroCamera = null;
     this.heroRenderer = null;
@@ -182,6 +185,7 @@ class Portfolio {
   }
 
   async init() {
+    this.basePath = window.location.pathname.includes('/abhishek-naik-portfolio/') ? '/abhishek-naik-portfolio' : '';
     this.initLenis();
     this.initCursorGlow();
     this.initNavigation();
@@ -505,12 +509,12 @@ class Portfolio {
           <div class="timeline-header">
             <div class="timeline-company">
               <div class="company-logo">
-                <img src="/logos/${exp.logoFile}" alt="${exp.company} logo" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <img src="${this.basePath}/logos/${exp.logoFile}" alt="${exp.company} logo" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                 <div class="logo-fallback" style="color: ${exp.logoColor}; border-color: ${exp.logoColor}; display: none;">${exp.company.charAt(0)}</div>
               </div>
               ${exp.clientLogoFile ? `
                 <div class="client-logo">
-                  <img src="/logos/${exp.clientLogoFile}" alt="${exp.clientLogoFile.replace('.svg', '')} logo" loading="lazy" onerror="this.style.display='none';">
+                  <img src="${basePath}/logos/${exp.clientLogoFile}" alt="${exp.clientLogoFile.replace('.svg', '')} logo" loading="lazy" onerror="this.style.display='none';">
                 </div>
               ` : ''}
               <div class="company-info">
@@ -549,7 +553,7 @@ class Portfolio {
             const logoFile = skillLogos[item];
             if (logoFile) {
               return `<span class="skill-item skill-item-with-logo">
-                <img src="/logos/${logoFile}" alt="${item}" loading="lazy" class="skill-logo" onerror="this.style.display='none';">
+                <img src="${basePath}/logos/${logoFile}" alt="${item}" loading="lazy" class="skill-logo" onerror="this.style.display='none';">
                 ${item}
               </span>`;
             }
